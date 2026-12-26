@@ -51,8 +51,10 @@ The tuned Random Forest achieved better recall for the bad-credit class than the
 ## How to Run
 1. Download or clone this repository.
 2. Open the notebook in Google Colab or Jupyter Notebook.
-3. Install the required Python libraries if needed.
-4. Run the notebook cells in order.
+
+The tuned Random Forest achieved a ROC-AUC score of 0.782, indicating a reasonable ability to distinguish between good-credit and bad-credit cases.
+4. Install the required Python libraries if needed.
+5. Run the notebook cells in order.
 
 ## Disclaimer
 This project is for educational purposes only and should not be used to make real-world lending decisions.
